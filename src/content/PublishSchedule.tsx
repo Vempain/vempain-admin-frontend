@@ -33,7 +33,7 @@ export function PublishSchedule(publishScheduleProps: PublishScheduleProps) {
                 {schedulePublish && (
                         <DatePicker
                                 key="publishDatePicker"
-                                showTime={{format: 'HH:mm', defaultValue: dayjs()}}
+                                showTime={{format: 'HH:mm', defaultOpenValue: dayjs()}}
                                 minuteStep={15 as const}
                                 format="YYYY-DD-MM HH:mm"
                                 onChange={handleDatePickerChange}

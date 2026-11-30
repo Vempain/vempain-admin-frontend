@@ -138,7 +138,7 @@ function ItemPublishTrigger() {
                             <h4>Delay trigger (seconds)</h4>
                             <DatePicker key={"publishDatePicker"}
                                         value={publishDate}
-                                        showTime={{format: 'HH:mm', defaultValue: dayjs()}}
+                                        showTime={{format: 'HH:mm', defaultOpenValue: dayjs()}}
                                         minuteStep={15 as const}
                                         format={'YYYY-DD-MM HH:mm'}
                                         onChange={(value, _dateString) => {
