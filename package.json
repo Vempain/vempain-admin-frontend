@@ -26,7 +26,7 @@
     "@ant-design/charts": "^2.6.7",
     "@ant-design/icons": "^6.3.4",
     "@vempain/vempain-auth-frontend" : "^2.4.3",
-    "@vempain/vempain-common-frontend" : "^1.1.3",
+    "@vempain/vempain-common-frontend" : "^1.1.4",
     "@vempain/vempain-rt-editor" : "1.1.4",
     "antd" : "^6.7.4",
     "axios": "^1.22.0",
