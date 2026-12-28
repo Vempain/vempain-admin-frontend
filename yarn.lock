@@ -1159,10 +1159,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/nonrecursive-glob-match@npm:^1.1.10":
-  version: 1.1.10
-  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.10"
-  checksum: 10c0/99b36dc89f185d15202306f5372a5f9246e2df494d6ad5b9226e966579dbc34f028169b9abc6ebdc031583f6099efca88ecb1266d0e74d2ae11eb05100dbbf45
+"@isaacs/nonrecursive-glob-match@npm:^1.1.13":
+  version: 1.1.13
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.13"
+  checksum: 10c0/624c1af528535551a41afb877e677a2068e492fb65ed1209479d03bca11141ab7dc7a19fd567d9dc25332cdc142a8ef80dca9dec61c5c6bf8565667c2e758227
   languageName: node
   linkType: hard
 
@@ -3414,9 +3414,9 @@ __metadata:
   linkType: hard
 
 "@ungap/structured-clone@npm:^1.3.0":
-  version: 1.4.0
-  resolution: "@ungap/structured-clone@npm:1.4.0"
-  checksum: 10c0/be74a389850d02901c836c07f10c1070d7604dab4070ba3c4b77c91665b90b4175d9f186189a02a399cf054fc051d3251418238564a4491d0164969e05c802a2
+  version: 1.4.1
+  resolution: "@ungap/structured-clone@npm:1.4.1"
+  checksum: 10c0/e75785cb041167840f348ac7b386b37a231333f030299d79cc5d5cb653846d50fe751c2ecb6951bd6d9e9aab80b9de11079b27c2a1561879b73148f589d33c1e
   languageName: node
   linkType: hard
 
@@ -3586,12 +3586,12 @@ __metadata:
     "@types/react-dom": "npm:^19.3.0"
     "@types/react-highlight-words": "npm:^0.20.1"
     "@typescript/native": "npm:typescript@^7.0.2"
-    "@vempain/vempain-auth-frontend": "npm:^2.4.3"
-    "@vempain/vempain-common-frontend": "npm:^1.1.4"
-    "@vempain/vempain-rt-editor": "npm:1.1.4"
+    "@vempain/vempain-auth-frontend": "npm:^2.4.5"
+    "@vempain/vempain-common-frontend": "npm:^1.1.6"
+    "@vempain/vempain-rt-editor": "npm:1.1.6"
     "@vitejs/plugin-react": "npm:^6.4.0"
     "@vitejs/plugin-react-swc": "npm:^4.3.3"
-    antd: "npm:^6.7.4"
+    antd: "npm:^6.7.5"
     axios: "npm:^1.23.0"
     dayjs: "npm:^1.11.23"
     dompurify: "npm:^3.5.2"
@@ -3600,7 +3600,7 @@ __metadata:
     eslint-plugin-react-hooks: "npm:^7.1.1"
     eslint-plugin-react-refresh: "npm:^0.5.8"
     globals: "npm:^17.15.1"
-    i18next: "npm:^27.2.16"
+    i18next: "npm:^27.2.17"
     jest: "npm:^30.5.2"
     jest-environment-jsdom: "npm:^30.5.2"
     leaflet: "npm:^1.9.4"
@@ -3608,10 +3608,10 @@ __metadata:
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     react-highlight-words: "npm:^1.0.0"
-    react-i18next: "npm:^18.0.4"
+    react-i18next: "npm:^18.0.5"
     react-leaflet: "npm:^5.0.0"
     react-router-dom: "npm:^7.18.8"
-    ts-jest: "npm:^29.4.15"
+    ts-jest: "npm:^29.4.16"
     typescript: "npm:^6.0.3"
     typescript-eslint: "npm:^8.77.0"
     vite: "npm:^8.4.6"
@@ -3619,32 +3619,32 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@vempain/vempain-auth-frontend@npm:^2.4.3":
-  version: 2.4.3
-  resolution: "@vempain/vempain-auth-frontend@npm:2.4.3::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40vempain%2Fvempain-auth-frontend%2F2.4.3%2Fe8d4ee42e996b2a4f93effd8d48e19f56ac4e46b"
+"@vempain/vempain-auth-frontend@npm:^2.4.5":
+  version: 2.4.5
+  resolution: "@vempain/vempain-auth-frontend@npm:2.4.5::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40vempain%2Fvempain-auth-frontend%2F2.4.5%2F58193e266b9ff1e10f95ffd57c682a2e5489696d"
   dependencies:
     "@ant-design/icons": "npm:^6.3.4"
-    antd: "npm:^6.7.4"
+    antd: "npm:^6.7.5"
     dayjs: "npm:^1.11.23"
-    i18next: "npm:^27.2.15"
-    react-i18next: "npm:^18.0.3"
+    i18next: "npm:^27.2.17"
+    react-i18next: "npm:^18.0.5"
   peerDependencies:
     axios: 1.20.0
     react: ^19.2.5
     react-dom: ^19.2.5
     react-router-dom: ^7.14.1
-  checksum: 10c0/643fcc0caf9742c5e765b483d2ec715119cf0d3d57f46fc4e16be4e18a0aa54f88f2b802bc1ada176a27acd99bf1986bdd41de660551db699b886dbae040d1b8
+  checksum: 10c0/c1bd38019cb8cbdc0005392eef1b2fe373d3ef10f842586b81ddee755a6055caf25a9bbc22c21e6683e64128b4efbebf7ebacad1ee661c7432c1550dfd4fcf83
   languageName: node
   linkType: hard
 
-"@vempain/vempain-common-frontend@npm:^1.1.4":
-  version: 1.1.4
-  resolution: "@vempain/vempain-common-frontend@npm:1.1.4::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40vempain%2Fvempain-common-frontend%2F1.1.4%2F514fca44a5e57d12401aeec040604fbefac51387"
+"@vempain/vempain-common-frontend@npm:^1.1.6":
+  version: 1.1.6
+  resolution: "@vempain/vempain-common-frontend@npm:1.1.6::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40vempain%2Fvempain-common-frontend%2F1.1.6%2F311c7bc259fa959993c394862215c90c1fd0f7d9"
   dependencies:
     dayjs: "npm:^1.11.23"
   peerDependencies:
     "@ant-design/icons": ^6.3.4
-    "@vempain/vempain-auth-frontend": ^2.4.3
+    "@vempain/vempain-auth-frontend": ^2.4.5
     antd: ^6.6.5
     axios: ^1.20.0
     leaflet: ^1.9.4
@@ -3652,13 +3652,13 @@ __metadata:
     react-dom: ^19.2.5
     react-i18next: ^17.0.15
     react-leaflet: ^5.0.0
-  checksum: 10c0/b9671756608efebc4dd445aeb32bed8990bd09dbdabac9dd57d4bd92fcda0cac19b777cb840d7272ece5d117e6470b6015f06aa9c799ca8e2735597047592540
+  checksum: 10c0/e58541d4cee259dddf5f2eef1be972bcc498ca56d129f3d1b690ce0bcb7f699ec685a9dbd179e1a2c021ac6c500862514d56a9c7706316ef7b12b8a616546bb3
   languageName: node
   linkType: hard
 
-"@vempain/vempain-rt-editor@npm:1.1.4":
-  version: 1.1.4
-  resolution: "@vempain/vempain-rt-editor@npm:1.1.4::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40vempain%2Fvempain-rt-editor%2F1.1.4%2Fc02110d53900d3d0454de93687bf6358f1435cea"
+"@vempain/vempain-rt-editor@npm:1.1.6":
+  version: 1.1.6
+  resolution: "@vempain/vempain-rt-editor@npm:1.1.6::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40vempain%2Fvempain-rt-editor%2F1.1.6%2F9b87fb8fb778369011622e0e5ff3dc1b9ed9598b"
   peerDependencies:
     "@ant-design/icons": ^6.2.3
     antd: ^6.4.3
@@ -3666,7 +3666,7 @@ __metadata:
     rc-virtual-list: ^3.19.2
     react: ^19.2.0
     react-dom: ^19.2.0
-  checksum: 10c0/30ff5ef2c28044e7e857d6526116d64c4e80ab827e44f57a5b4defa26b295bd026e4fe8ec67b45cd5aa8435ca306892bd3aeff16135e54c74f33797ca23ab536
+  checksum: 10c0/66771533bd6aff30cdcb5763707c30f6f3f09c932c17b83c5521c32e5946a668f37aa173668a87ff73bfb6f2de29049622ee88c6d9cf71c078ec968005517059
   languageName: node
   linkType: hard
 
@@ -3745,14 +3745,14 @@ __metadata:
   linkType: hard
 
 "ajv@npm:^6.14.0":
-  version: 6.15.0
-  resolution: "ajv@npm:6.15.0"
+  version: 6.15.1
+  resolution: "ajv@npm:6.15.1"
   dependencies:
     fast-deep-equal: "npm:^3.1.1"
     fast-json-stable-stringify: "npm:^2.0.0"
     json-schema-traverse: "npm:^0.4.1"
     uri-js: "npm:^4.2.2"
-  checksum: 10c0/67966499dd272ecde1c2e467084411132891523d057487587879d39ac04207f4351b7b2324c83198013967fbfa632c1612adc960114a30770fbe07a0773b32c2
+  checksum: 10c0/b610f17ec26430441be7d185a08e8cdc19b097c08e83645b3b404abbbc227ae0183e3e0c2d3866771f0ecd70bd7244c45a336c09d2d5414ba8260193b50264a0
   languageName: node
   linkType: hard
 
@@ -3802,9 +3802,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"antd@npm:^6.7.4":
-  version: 6.7.4
-  resolution: "antd@npm:6.7.4"
+"antd@npm:^6.7.5":
+  version: 6.7.5
+  resolution: "antd@npm:6.7.5"
   dependencies:
     "@ant-design/colors": "npm:^8.0.1"
     "@ant-design/cssinjs": "npm:~2.1.2"
@@ -3856,7 +3856,7 @@ __metadata:
   peerDependencies:
     react: ">=18.0.0"
     react-dom: ">=18.0.0"
-  checksum: 10c0/44e457148babcc3037151f7b1b7bcb647580c1af77221be06317b6427033baaa5d01f532161e244a9afdb7ec7ea9a737099854cf117eb1b8f22a49b51e0a2b85
+  checksum: 10c0/108ab944b23ed5966c75d3968b872ef1c8e7b1bedab54740e0c46a7f7b276706e996fecaab3a1bc32086178d702c525ef25fe8f2681d909daa59a54c554a33b1
   languageName: node
   linkType: hard
 
@@ -4743,9 +4743,9 @@ __metadata:
   linkType: hard
 
 "electron-to-chromium@npm:^1.5.513":
-  version: 1.5.514
-  resolution: "electron-to-chromium@npm:1.5.514"
-  checksum: 10c0/dc4a7176d635d54e9293427f5e58874f8cce5848bb7d42d21fb52f59bc06f9bfe17453263abfcc2555203e7a725b7cd4fe2777ce7ec6665b7e43f875e4bdb474
+  version: 1.5.515
+  resolution: "electron-to-chromium@npm:1.5.515"
+  checksum: 10c0/545ffb14cb1e6f2f4f595ca0f8d949a12f18b71a74d68e2650636a7ccca0f8ff0648c63305cebbd541a07a4c302679b026f5b67effc28e9916e3064a0f65f45f
   languageName: node
   linkType: hard
 
@@ -5059,9 +5059,9 @@ __metadata:
   linkType: hard
 
 "fast-deep-equal@npm:^3.1.1, fast-deep-equal@npm:^3.1.3":
-  version: 3.1.3
-  resolution: "fast-deep-equal@npm:3.1.3"
-  checksum: 10c0/40dedc862eb8992c54579c66d914635afbec43350afbbe991235fdcb4e3a8d5af1b23ae7e79bef7d4882d0ecee06c3197488026998fb19f72dc95acff1d1b1d0
+  version: 3.1.5
+  resolution: "fast-deep-equal@npm:3.1.5"
+  checksum: 10c0/00c3f4aac5883386a50dc79b4a1a9dcb7696ef20f7fc3071790355734d16e17256dc15c650da03f030bea79904b81591b9625f0e23f5c7fe7d513b542e4d899b
   languageName: node
   linkType: hard
 
@@ -5534,15 +5534,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"i18next@npm:^27.2.15, i18next@npm:^27.2.16":
-  version: 27.2.16
-  resolution: "i18next@npm:27.2.16"
+"i18next@npm:^27.2.17":
+  version: 27.2.17
+  resolution: "i18next@npm:27.2.17"
   peerDependencies:
     typescript: ^5 || ^6 || ^7
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/7028b5cef87ddd8e6c28287706f375a2119d146c3e7a9ab645b0716b89dec29ca82febefdd74e1c163e79b0eec6f99a7e2a3f20b458e4ad3805446080d223c47
+  checksum: 10c0/dca94c982011c1c29dfe9a325ad82e236761c9020cb0d45896aa011b94f4440e60d57a85273b458dc1fe97ba4284d907454d22a073a4e42f2da4c7c5eacba537
   languageName: node
   linkType: hard
 
@@ -6495,9 +6495,9 @@ __metadata:
   linkType: hard
 
 "lru-cache@npm:^11.0.0":
-  version: 11.6.6
-  resolution: "lru-cache@npm:11.6.6"
-  checksum: 10c0/b81a341c6b556f505ad8376789416b93c33aba618ad9f8dbfd8d1516ec8f800f3221bb5d2cbb5103daf8ddc8573302d30f1ac8f5e1a5862078b7df0c98db9a04
+  version: 11.6.8
+  resolution: "lru-cache@npm:11.6.8"
+  checksum: 10c0/f425b8dd4f91c43985da6e0cb35bb55ff15fde73b56080302b252955b88520d2e03b25d2d662c328f047f88e2e71d2ecf50d980eb8aeb8141f8255285f6f59e6
   languageName: node
   linkType: hard
 
@@ -6589,12 +6589,12 @@ __metadata:
   linkType: hard
 
 "minimatch@npm:^11.0.1, minimatch@npm:^11.0.5":
-  version: 11.0.22
-  resolution: "minimatch@npm:11.0.22"
+  version: 11.0.28
+  resolution: "minimatch@npm:11.0.28"
   dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.1.10"
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.13"
     brace-expansion: "npm:^5.1.6"
-  checksum: 10c0/e65d3680c1f32a573e72171d57558f6a0e89f0921202a2302bebfd2929d401fd59615f8f6cfba8256e8655c5ef61df1ef1768cb420b333a8b3d20a88cb52ab6e
+  checksum: 10c0/5b1e8c8c5452ad1f437a9140a45a91d57ad7252947aff1799ee99b9e998ff0da32c4547a9f1649233c0bc37333472f440f397a5dcb15bf14c3e0f46b01732f6b
   languageName: node
   linkType: hard
 
@@ -6744,9 +6744,9 @@ __metadata:
   linkType: hard
 
 "node-releases@npm:^2.0.70":
-  version: 2.0.70
-  resolution: "node-releases@npm:2.0.70"
-  checksum: 10c0/54d21b25ebbca612597d79a20d720b3b09717e9364e363532885813b7c977d496e68adc29d29247bc5eb10103cc20b7f632b7ecfed4abb95b27834ab391de3ed
+  version: 2.0.71
+  resolution: "node-releases@npm:2.0.71"
+  checksum: 10c0/858f5ae67acdf09b890d0cac3183dda66724fd77385cec09c6c8713f7ef6e0d9777a8dfb1c789a47741801ecf3c1aa2ca4bf05bc2244e1c4ba604ecae53004bf
   languageName: node
   linkType: hard
 
@@ -7099,9 +7099,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-i18next@npm:^18.0.3, react-i18next@npm:^18.0.4":
-  version: 18.0.4
-  resolution: "react-i18next@npm:18.0.4"
+"react-i18next@npm:^18.0.5":
+  version: 18.0.5
+  resolution: "react-i18next@npm:18.0.5"
   dependencies:
     html-parse-stringify: "npm:^4.0.1"
   peerDependencies:
@@ -7114,7 +7114,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 10c0/e5064b41c3408be46c83844832900646b73bc2230ac09ce282f8f98cf9120f0687f2e37d43de3fbd342b37fea577ac93360281b38e8b952528a580e7f3b491ae
+  checksum: 10c0/fd4f44cd399bebb438722beae17ee7c43a35cfbb256d73f85f77116f1cef01e8837f1b46b6f21b50ef3ff35b6dfec83ad5be2b4ba8dae726fa04f0a66061ff26
   languageName: node
   linkType: hard
 
@@ -7332,7 +7332,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"semver@npm:^7.3.5, semver@npm:^7.5.3, semver@npm:^7.5.4, semver@npm:^7.7.2, semver@npm:^7.7.3, semver@npm:^7.8.5":
+"semver@npm:^7.3.5, semver@npm:^7.5.3, semver@npm:^7.5.4, semver@npm:^7.7.2, semver@npm:^7.7.3, semver@npm:^7.8.6":
   version: 7.8.6
   resolution: "semver@npm:7.8.6"
   bin:
@@ -7592,9 +7592,9 @@ __metadata:
   linkType: hard
 
 "tar@npm:^8.0.2":
-  version: 8.2.0
-  resolution: "tar@npm:8.2.0"
-  checksum: 10c0/3889ebf129a4fdddc324007fa6e4414dfb859f29b54970f523adc5c96cd72052a14d8bf541adbbf7347e467ab101f6e6e6eaa6bf662338cd5586c200514d50d6
+  version: 8.2.2
+  resolution: "tar@npm:8.2.2"
+  checksum: 10c0/9a1e16ef4807cdb84dba9629dd55a23fa96fb1031cc2f6a51df464b58fe70a330c5d7cf9dd52fdd64948a2c996ca1dd7f4373247906637462b1e70f6572a29ba
   languageName: node
   linkType: hard
 
@@ -7680,9 +7680,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ts-jest@npm:^29.4.15":
-  version: 29.4.15
-  resolution: "ts-jest@npm:29.4.15"
+"ts-jest@npm:^29.4.16":
+  version: 29.4.16
+  resolution: "ts-jest@npm:29.4.16"
   dependencies:
     bs-logger: "npm:^0.2.6"
     fast-json-stable-stringify: "npm:^2.1.0"
@@ -7690,7 +7690,7 @@ __metadata:
     json5: "npm:^2.2.3"
     lodash.memoize: "npm:^4.1.2"
     make-error: "npm:^1.3.6"
-    semver: "npm:^7.8.5"
+    semver: "npm:^7.8.6"
     type-fest: "npm:^4.41.0"
     yargs-parser: "npm:^21.1.1"
   peerDependencies:
@@ -7716,7 +7716,7 @@ __metadata:
       optional: true
   bin:
     ts-jest: cli.js
-  checksum: 10c0/99f8f71c0ee07adc036cf8917eadb29a2a5e002ed695e568c464a51661352a042bf69539d29a3e2c43773fc4e7525d47eae6dfabef45277b3a85a6d2a28a1071
+  checksum: 10c0/bc15c8110686e5db615b188d92754a73327deb6dd80a7d554323449f2357c0d6960cf99ef4affa48c3d68d0d8cf8fed5b1197738bc84835f1b670af3d001cd36
   languageName: node
   linkType: hard
 
